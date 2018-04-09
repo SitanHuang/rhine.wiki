@@ -22,9 +22,11 @@ Normally, a division with less than full health will be reinforced, unless:
 A divsion with less than full health will have proportional strengths. [More here.](https://github.com/SitanHuang/rhine/wiki/Divisions)
 
 ## Factories
-Factories produce equipments once a turn in order to deploy new a division.
+Factories produce equipments used in deploying new a division.
 
-Factories also product construction points which currently are used for building new factories.
+Factories also produce construction points which currently are used for building new factories.
+
+The above happen once a turn.
 
 New factories can be built in any terrain of friendly territory, the maximum building slots varies in terrains. It can be **captured and utilized** by the enemy.
 
