@@ -1,0 +1,30 @@
+A division consists of soldiers, light equipments and heavy equipments.
+
+## Selecting divisions
+By **left-clicking** provinces, the divisions on that province will be added to the Selection list, you can select divisions in **multiple** provinces.
+
+All selected divisions are shown in the **right panel**. **Hovering** each can give you details of each.
+
+Press `X` buttons in the right panel can remove divisions from the selection list.
+## Out-of-supply
+For supply lines, visit [here](https://github.com/SitanHuang/rhine/wiki/Logistics-Tab#supplies).
+10% of alive soldiers will starve to death per turn once out-of-supply.
+## Movement
+By **right-clicking** provinces, all selected divisions will route to that province.
+### Retreat
+Units will retreat if the % of alive soldiers is lower than the % set under the `Policy` tab.
+### Speed
+The speed of divisions are affected mainly by its manpower, soft equipments and terrains.
+
+For example, `4.7km/h` in the game means maximum 4.7 provinces per turn.
+
+**Divisions in a defensive combat cannot move unless retreated**
+
+## Combat status
+If any, the small squares on the top-left corner of provinces indicate the average % toward victory of all divisions executing offensive orders.
+
+The color of the small squares is the % of a range between red to green.
+
+If your divisions are defending, you can check the small squares of the enemy province.
+
+By **hovering** those small squares, the accurate % toward victory will be shown.
