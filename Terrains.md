@@ -33,5 +33,5 @@ Character: `M`
 Character: `R`
 * **Defense:** +100%
 * **Attrition:** 60%
-* **Movement:** 100%
+* **Movement:** +0%
 * **Max building slots:** 0
