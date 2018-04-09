@@ -7,10 +7,10 @@ PlayerID is shown in the top-left most box, it is a number starting from 0.
 
 In the current version,
 
-`
+```
 Player #0: Red
 Player #1: Blue
-`
+```
 
 ## Ending turns
 Orders are executed after Pass(shortcut key 4 or click on the 4th tab in the left pane).
