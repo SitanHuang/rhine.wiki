@@ -39,3 +39,5 @@ Can be adjusted by the slider under `Production Ratio`. The numbers below indica
 All divisions must be supplied by at least one city. Without any supply, a division will starve.
 
 The button `Toggle Supplies View` will show numbers on the map that indicates how many cities are supplying a province.
+
+Supplies of individual divisions can be viewed by selecting divisions and hover on their names on the right pane.
