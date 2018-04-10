@@ -6,13 +6,34 @@ By **left-clicking** provinces, the divisions on that province will be added to 
 All selected divisions are shown in the **right panel**. **Hovering** each can give you details of each.
 
 Press `X` buttons in the right panel can remove divisions from the selection list.
-## Out-of-supply
+### Strength
+The soft & hard attack depends on the terrain, skill, supply, encircle penalty and # of alive soldiers.
+
+### Encircle Penalty
+Even under full supply, the strength of divisions will be deducted by:
+```
+EP Deduction In Strength = [(number of adjacent enemy blocks) - 1] / 4 * Strength
+```
+**Note: Adjacent applies to horizontal & vertical only.**
+
+### Skill
+
+Skills will increase by the 4th root of the difference between enemy divisions during a battle.
+
+Strength is then multiplied by the skill.
+
+Skill can be viewd by **hovering** selected divisions in right pane.
+
+### Out-of-supply
 For supply lines, visit [here](https://github.com/SitanHuang/rhine/wiki/Logistics-Tab#supplies).
 10% of alive soldiers will starve to death per turn once out-of-supply.
+
 ## Movement
 By **right-clicking** provinces, all selected divisions will route to that province.
+
 ### Retreat
 Units will retreat if the % of alive soldiers is lower than the % set under the `Policy` tab.
+
 ### Speed
 The speed of divisions are affected mainly by its manpower, soft equipments and terrains.
 
