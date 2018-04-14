@@ -6,6 +6,7 @@ By **left-clicking** provinces, the divisions on that province will be added to 
 All selected divisions are shown in the **right panel**. **Hovering** each can give you details of each.
 
 Press `X` buttons in the right panel can remove divisions from the selection list.
+Press the name of a division in the right panel can deselect all others but that one.
 ### Strength
 The soft & hard attack depends on the terrain, skill, supply, encircle penalty and # of alive soldiers.
 
