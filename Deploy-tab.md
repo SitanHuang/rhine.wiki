@@ -4,7 +4,7 @@ To deploy new divisions in selected cities, you must have enough light & heavy e
 
 More in [Logistics](https://github.com/SitanHuang/rhine/wiki/Logistics-Tab) and [Divisions](https://github.com/SitanHuang/rhine/wiki/Divisions).
 
-Deployed divisions will always have full strength and skill 1.
+Deployed divisions will always have full strength and low skill(will train itself automatically).
 
 ### Template
 The templates include three parts: manpower, light equip. and heavy equipments. They determine the soft attack, hard attack and speed of a division.
