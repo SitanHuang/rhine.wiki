@@ -19,6 +19,8 @@ EP Deduction In Strength = [(number of adjacent enemy blocks) - 1] / 4 * Strengt
 
 ### Skill
 
+**Newly created divisions will have low skills and will increase automatically.** (Starting from 0.6.4)
+
 Skills will increase by the 4th root of the difference between enemy divisions during a battle.
 
 Strength is then multiplied by the skill.
