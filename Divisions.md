@@ -1,11 +1,12 @@
 A division consists of soldiers, light equipments and heavy equipments.
 
 ## Selecting divisions
-By **left-clicking** provinces, the divisions on that province will be added to the Selection list, you can select divisions in **multiple** provinces.
+By **left-clicking** provinces, the divisions on that province will be added to the Selection list, you can select divisions in **multiple** provinces by holding shift.
 
 All selected divisions are shown in the **right panel**. **Hovering** each can give you details of each.
+Right click to set division path. Hold shift and right click will set path from the end point from the previous path.
 
-Press `X` buttons in the right panel can remove divisions from the selection list.
+Press ESC can remove the last division from the selection list.
 Press the name of a division in the right panel can deselect all others but that one.
 ### Strength
 The soft & hard attack depends on the terrain, skill, supply, encircle penalty and # of alive soldiers.
